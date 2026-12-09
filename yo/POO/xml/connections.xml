@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<connections>
+  <connection>
+    <dni from="session">m1234</dni>
+    <name from="session">Lionel</name>
+    <last_name from="session">Messi</last_name>
+    <login_time>2026-11-13 21:15:29</login_time>
+    <logout_time>2026-11-13 21:15:38</logout_time>
+    <status>expired</status>
+    <time_connection>Tiempo de conexión: 0 horas, 0 minutos, 9 segundos</time_connection>
+  </connection>
+</connections>
