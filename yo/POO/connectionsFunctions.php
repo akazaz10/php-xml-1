@@ -2,6 +2,18 @@
 session_start();
 require_once './config.php';
 
+
+
+function userActive($userDni, $xmlConnections) {
+
+    $activeConnection = $xmlConnections->xpath("connection[dni = '{$userDni}' and status = 'active']");
+
+    return !empty($activeConnection) ? true : false;
+}
+
+
+
+
 function addNewConnection($connectionsXml) {
 
     $newConnection = $connectionsXml->addChild("connection");

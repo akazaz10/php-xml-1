@@ -4,12 +4,6 @@ session_start();
 require_once './config.php';
 
 
-function userActive($userDni, $xmlConnections) {
-
-    $activeConnection = $xmlConnections->xpath("connection[dni = '{$userDni}' and status = 'active']");
-
-    return !empty($activeConnection) ? true : false;
-}
 
 function parametersComprobation($usersXml, $userDni, $userName, $userLastName, $userAge, $userPassword) {
 
